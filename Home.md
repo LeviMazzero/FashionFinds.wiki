@@ -446,5 +446,29 @@ Etapas para o Comerciante:
     O comerciante pode acessar o site da loja para gerenciar seus produtos, pedidos e estoque.
     Ele pode adicionar novos produtos, atualizar fotos e descrições, alterar preços e definir a disponibilidade em estoque.
     O comerciante também pode visualizar o histórico de vendas, gerar relatórios e gerenciar seus clientes.
-   
+
+Diagrama de classes:
+
+![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/cff8dbb7-c86b-4102-81ec-1aef9cf47242)
+
+Diagramas de sequencia:
+
+1. Diagrama de segurança
+![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/977a38f0-5f20-4c46-af7c-d63be3516f26)
+
+2. Diagrama de Desempenho
+![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/bb619774-03f4-41ea-a4dc-b3dd082698b0)
+
+3. Diagrama de Acessibilidade
+![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/2b0d184d-e8f6-4c11-82b9-69714a31a137)
+
+4. Diagrama de Gerenciar um grande número de usuários e transações
+![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/9389fa3f-663f-4422-8e4f-02bd13149c34)
+
+5.Diagrama de 
+![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/dd750f1c-2ad9-45c8-9d9e-1d79dd4852bf)
+
+6. Diagrama de
+
+7. Diagrama de
 *"Empoderando microempreendedores, conectando comunidades."*
