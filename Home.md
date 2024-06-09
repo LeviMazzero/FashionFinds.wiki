@@ -465,10 +465,13 @@ Diagramas de sequencia:
 4. Diagrama de Gerenciar um grande número de usuários e transações
 ![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/9389fa3f-663f-4422-8e4f-02bd13149c34)
 
-5.Diagrama de 
-![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/dd750f1c-2ad9-45c8-9d9e-1d79dd4852bf)
+5.Diagrama de Manutenabilidade
+![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/fcf1a984-4760-4afc-a08d-1492bf28f01c)
 
-6. Diagrama de
+6. Diagrama de Disponibilidade
+![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/7911fab7-9214-46e5-bc29-144e761ff48c)
 
-7. Diagrama de
+7. Diagrama de Usabilidade
+![image](https://github.com/LeviMazzero/FashionFinds/assets/91742210/8deca8ef-03bf-485a-977e-503db5e55b42)
+
 *"Empoderando microempreendedores, conectando comunidades."*
